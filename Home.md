@@ -1,1 +1,14 @@
 Welcome to the example_template wiki!
+
+### Things to add:
+
+- general description of coding principles
+- how to make symbolic links
+
+### Prerequisities
+
+- Python, callable from the command line as ```python3```
+- R, callable from the command line as ```Rscript```
+- (Stata, Matlab tba)
+- A Latex distribution (draft tba.)
+- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (Link to be added)
