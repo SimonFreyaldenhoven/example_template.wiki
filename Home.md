@@ -5,6 +5,7 @@ This is a simple repository designed to get familiar with Git and the coding pri
 ### Things to add:
 
 - general description of coding principles
+- workflow (issue -> branch -> Pull Request -> review -> squash merge) (pulling frequently from main)
 - how to make symbolic links
 
 ### Prerequisities
