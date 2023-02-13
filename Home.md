@@ -1,4 +1,6 @@
-Welcome to the example_template wiki!
+## Welcome to the example_template wiki! 
+
+This is a simple repository designed to get familiar with Git and the coding principles we use.
 
 ### Things to add:
 
