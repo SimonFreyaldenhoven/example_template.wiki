@@ -6,6 +6,7 @@ This is a simple repository designed to get familiar with Git and the coding pri
 
 - general description of coding principles
 - workflow (issue -> branch -> Pull Request -> review -> squash merge) (pulling frequently from main)
+     - Grabbing stable links, posting issue summary comments, deleting branch
 - how to make symbolic links
 
 ### Prerequisities
