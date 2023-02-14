@@ -5,27 +5,27 @@ This is a simple repository designed to get familiar with Git and the coding pri
 ## Git
 
 We use git as for version control in our projects. Depending on the nature of the project we will use either Github or Gitlab to host the project. The differences between the two are minor. On either platform, we mainly use issues to manage tasks and streamline communication around our projects. Think of these as our "project management" tool.
-**Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox. To link the shared dropbox folder and make sure the relative paths are the same for everyone we use symbolic links, We create a shortcut at the base of the repository called ```datastore``` that links to the respective dropbox folder.
 
-For example,  in Windows:
-mklink /J <location of this repo>\datastore\ <location of shared Dropbox folder>
+**Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox. To link the shared dropbox folder and make sure the relative paths are the same for everyone we use symbolic links. In particular, we create a junction at the base of the repository called ```datastore``` that links to the respective dropbox folder.
 
-The ```.gitignore``` file makes sure that the datastore fodler and its content is not tracked in git.
+For example,  in Windows the following commmand in ```cmd``` will create the correct junction:
+`mklink /J <location of this repo>\datastore\ <location of shared Dropbox folder>`
 
-### Git Resources
+The ```.gitignore``` file makes sure that the datastore folder and its content is not tracked in git.
 
-Some Recommended reading to learn more about Git:
+
+_Some Recommended reading to learn more about Git_:
 - Recommended starting point is this tutorial from [software carpentry](https://swcarpentry.github.io/git-novice/)
 - a more comprehensive resource is the [git book](https://git-scm.com/book/en/v2)
 - for when you inevitably make mistakes, [dangitgit](https://dangitgit.com/en) has solutions for helping with common errors
 
-### Workflow
+## Workflow
 
-The general workflow is as follows. 
+The general workflow we use (also see [here](https://docs.github.com/en/get-started/quickstart/github-flow)) is as follows. 
 
 * We first open an an issue for what we aim to do. This should be a well defined task than can be tackled in a timely manner. Ideally we do not have any "stale issues" that are not actively worked on.  (Instead, we keep a general To-do list in the wiki of a project). Make sure the issue has an informative and concrete title. 
 
-* We next create a branch for this issue (this can be done directly in both github and gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMER) in your commit message. That way your committ show up in the issue on Github.
+* We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github.
 
 * While working on this branch, it is good practice to frequently pull changes from the main branch, This helps to avoid conflicts down the line. All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
 
@@ -33,10 +33,10 @@ The general workflow is as follows.
 
 * Delete the issue branch after it is merged and make sure the issue is closed
 
-### Some useful GitHub shortcuts (press ? on any github page for a list)
+### Some useful GitHub shortcuts (press ? on any Github page for a list)
 
 - press y to grab a [stable link](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
-- hightlight a comment and press r to quote that comment in a new reply
+- highlight a comment and press r to quote that comment in a new reply
 - copy the link to a comment or a commit and it will format nicely when you paste it in a new comment
 - Ctrl + k for hyperlinking
 - Ctrl + e for adding code 
@@ -47,25 +47,23 @@ The general workflow is as follows.
 `print("This is collapsed, and is helpful for not crowding the text with code and figures")`
 
 </details>
-    
-### Things to add:
 
-- how to make symbolic links
+## Coding Practices
 
-
-## Research Practices
-
-- always know the level of the data you are working with (is it unique at the date level? The person-date level? Something else?)
-- check for missing values or duplicate unique ids before joining
-- pick a [naming convention](https://curc.readthedocs.io/en/latest/programming/coding-best-practices.html) for your code, e.g., `function_name`/`Function_Name`/`functionName`/`function.name`
-    * more important than using a particular convention is that you *have* a convention and you **stick** to it
+- do a quick "sanity check", specially for more complicated code. Does it work as intended on a very small subset of the data, or for a specific combination of parameters, where you know what you should get? missing values can also be a good indication of trouble.
+- pick a [naming convention](https://curc.readthedocs.io/en/latest/programming/coding-best-practices.html) for your code, e.g., `function_name`/`Function_Name`/`functionName`/`function.name` and stick to it.
+- Use informative names for both scripts, functions, and variables. Good code needs little to no annotation. If you find yourself needing to explain what a function does, rethink how you can write it more clearly.
+- We use functions, rather than long unorganized scripts. Functions should not typically be overly long (say 200 lines at most). If a function does many things, break it up into smaller parts.
+- In general, functions within a script follow a "hierarchical" order: We start with a "main function" (```main```), followed by the functions that are called from ```main```, and any helper functions. That way it is clear from the top of the file what it is the script does.
 
 ## Prerequisities
+
+You need to have the following installed on your machine to run this template:
 
 - both ```git``` and ```git lfs``` (the latter is for larger files)
 - Dropbox
 - Python, callable from the command line as ```python3```
 - R, callable from the command line as ```Rscript```
-- (Stata, Matlab tba)
-- A Latex distribution (draft tba.)
-- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (Link to be added)
+- (Stata, Matlab will be added to this example repo in the future)
+- A Latex distribution
+- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (or you can create an empty folder called ```datastore``` at the base of the repo)
