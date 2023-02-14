@@ -27,9 +27,11 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github. Don't be afraid to commit frequently, all commits will be squashed into a single commit anyways when we merge this branch (see below)).
 
+* All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
+
 * If you are assigned an issue, try to post an update at least once a week, even if it is just "I have not had a chance to work on this yet", so everyone is in the loop on the progress.
 
-* While working on this branch, it is good practice to frequently pull changes from the main branch, This helps to avoid conflicts down the line. All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
+* While working on this branch, it is good practice to frequently pull changes, especially when multiple people are working on the same issue. This helps to avoid conflicts down the line. Whenever new commits are present on the main branch (e.g. after an unrelated Merge Request is completed), it is also a good idea to pull those into the issue branch to avoid conflicts during the merge request.
 
 * When the work is completed, we start a pull request which usually involves a peer review. Only once this review is complete (and any concerns are addressed), the changes are merged back to the main branch. For this merge, we use [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) commits to keep the number of commits on the main branch to a minimum.. 
 
