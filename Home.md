@@ -1,16 +1,39 @@
 ## Welcome to the example_template wiki! 
 
-This is a simple repository designed to get familiar with Git and the coding principles we use.
+This is a simple repository designed to get familiar with Git and the coding principles we use. Much of this document is based on the [gslab manual](https://github.com/gslab-econ/lab-manual/wiki/Introduction). The same authors have a a great background reading: [Code and Data for the Social Sciences: A Practitioner's Guide](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) that I recommend to read before continuing.
 
 ## Git
 
-### Resources
+We use git as for version control in our projects. Depending on the nature of the project we will use either Github or Gitlab to host the project. The differences between the two are minor. On either platform, we mainly use issues to manage tasks and streamline communication around our projects. Think of these as our "project management" tool.
+**Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox. To link the shared dropbox folder and make sure the relative paths are the same for everyone we use symbolic links, We create a shortcut at the base of the repository called ```datastore``` that links to the respective dropbox folder.
 
+For example,  in Windows:
+mklink /J <location of this repo>\datastore\ <location of shared Dropbox folder>
+
+The ```.gitignore``` file makes sure that the datastore fodler and its content is not tracked in git.
+
+### Git Resources
+
+Some Recommended reading to learn more about Git:
 - Recommended starting point is this tutorial from [software carpentry](https://swcarpentry.github.io/git-novice/)
 - a more comprehensive resource is the [git book](https://git-scm.com/book/en/v2)
 - for when you inevitably make mistakes, [dangitgit](https://dangitgit.com/en) has solutions for helping with common errors
 
-### GitHub shortcuts
+### Workflow
+
+The general workflow is as follows. 
+
+* We first open an an issue for what we aim to do. This should be a well defined task than can be tackled in a timely manner. Ideally we do not have any "stale issues" that are not actively worked on.  (Instead, we keep a general To-do list in the wiki of a project). Make sure the issue has an informative and concrete title. 
+
+* We next create a branch for this issue (this can be done directly in both github and gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMER) in your commit message. That way your committ show up in the issue on Github.
+
+* While working on this branch, it is good practice to frequently pull changes from the main branch, This helps to avoid conflicts down the line. All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
+
+* When the work is completed, we start a pull request which usually involves a peer review. Only once this review is complete (and any concerns are addressed), the changes are merged back to the main branch. For this merge, we use [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) commits to keep the number of commits on the main branch to a minimum.. 
+
+* Delete the issue branch after it is merged and make sure the issue is closed
+
+### Some useful GitHub shortcuts (press ? on any github page for a list)
 
 - press y to grab a [stable link](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
 - hightlight a comment and press r to quote that comment in a new reply
@@ -24,23 +47,9 @@ This is a simple repository designed to get familiar with Git and the coding pri
 `print("This is collapsed, and is helpful for not crowding the text with code and figures")`
 
 </details>
-
-### Merge Request Workflow
-
-1.  Make comments in review, make changes.
-2.  Grab a [stable link](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) to the issue branch, which you can use in your summary comment. (In branches where we have issue-specific folders, we grab a stable link to the issue sub as well, and remove the issue sub before the next step.)
-3.  [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits).
-4.  Remove the issue branch.
-5.  Post a summary comment under the issue thread, include the stable link to the issue branch (also to the issue sub, but this is not always applicable). Include the hash of the commit where the changes were merged into main.
-6.  Link to that comment under the thread for the pull request.
     
-Workflow from Jesse Shapiro and based off of [gslab manual](https://github.com/gslab-econ/lab-manual/wiki/Introduction)
-
 ### Things to add:
 
-- general description of coding principles
-- workflow (issue -> branch (from "Create a branch" under the Development tab in the issue) -> Pull Request -> review -> squash merge) (pulling frequently from main)
-     - Grabbing stable links, posting issue summary comments, deleting branch
 - how to make symbolic links
 
 
@@ -53,6 +62,8 @@ Workflow from Jesse Shapiro and based off of [gslab manual](https://github.com/g
 
 ## Prerequisities
 
+- both ```git``` and ```git lfs``` (the latter is for larger files)
+- Dropbox
 - Python, callable from the command line as ```python3```
 - R, callable from the command line as ```Rscript```
 - (Stata, Matlab tba)
