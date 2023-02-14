@@ -35,7 +35,7 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * Delete the issue branch after it is merged and make sure the issue is closed
 
-### Some useful GitHub shortcuts (press ? on any Github page for a list)
+_Some useful GitHub shortcuts (press `?` on any Github page for a list)_
 
 - press y to grab a [stable link](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
 - highlight a comment and press r to quote that comment in a new reply
