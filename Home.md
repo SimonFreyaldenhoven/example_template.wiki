@@ -25,7 +25,9 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * We first open an an issue for what we aim to do. This should be a well defined task than can be tackled in a timely manner. Ideally we do not have any "stale issues" that are not actively worked on.  (Instead, we keep a general To-do list in the wiki of a project). Make sure the issue has an informative and concrete title. 
 
-* We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github.
+* We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github. Don't be afraid to commit frequently, all commits will be squashed into a single commit anyways when we merge this branch (see below)).
+
+* If you are assigned an issue, try to post an update at least once a week, even if it is just "I have not had a chance to work on this yet", so everyone is in the loop on the progress.
 
 * While working on this branch, it is good practice to frequently pull changes from the main branch, This helps to avoid conflicts down the line. All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
 
@@ -50,11 +52,13 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 ## Coding Practices
 
-- do a quick "sanity check", specially for more complicated code. Does it work as intended on a very small subset of the data, or for a specific combination of parameters, where you know what you should get? missing values can also be a good indication of trouble.
+- While working, do a quick "sanity check" every now and then, especially for more complicated code. Does it work as intended on a very small subset of the data, or for a specific combination of parameters, where you know what you should get? missing values can also be a good indication of trouble.
 - pick a [naming convention](https://curc.readthedocs.io/en/latest/programming/coding-best-practices.html) for your code, e.g., `function_name`/`Function_Name`/`functionName`/`function.name` and stick to it.
 - Use informative names for both scripts, functions, and variables. Good code needs little to no annotation. If you find yourself needing to explain what a function does, rethink how you can write it more clearly.
 - We use functions, rather than long unorganized scripts. Functions should not typically be overly long (say 200 lines at most). If a function does many things, break it up into smaller parts.
 - In general, functions within a script follow a "hierarchical" order: We start with a "main function" (```main```), followed by the functions that are called from ```main```, and any helper functions. That way it is clear from the top of the file what it is the script does.
+- Try not to repeat any code (and never copy and paste the same function into two scripts.). Instead, any functions that are used in several scripts will be defined once in a separate script stored under ```source/lib```.
+
 
 ## Prerequisities
 
