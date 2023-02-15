@@ -60,16 +60,15 @@ _Some useful GitHub shortcuts (press `?` on any Github page for a list)_
 - We use functions, rather than long unorganized scripts. Functions should not typically be overly long (say 200 lines at most). If a function does many things, break it up into smaller parts.
 - In general, functions within a script follow a "hierarchical" order: We start with a "main function" (```main```), followed by the functions that are called from ```main```, and any helper functions. That way it is clear from the top of the file what it is the script does.
 - Try not to repeat any code (and never copy and paste the same function into two scripts.). Instead, any functions that are used in several scripts will be defined once in a separate script stored under ```source/lib```.
-
+- Every repo will contain a main script that runs all of the code by itself. In this repo, you can find it under `analysis/source/main.py`. This From there you should be able to find your way to whatever part of the code pipeline you are interested in, and can surmise the order in which the code is run.
 
 ## Prerequisities
 
 You need to have the following installed on your machine to run this template:
 
 - both ```git``` and ```git lfs``` (the latter is for larger files)
-- Dropbox
 - Python, callable from the command line as ```python3```
 - R, callable from the command line as ```Rscript```
 - (Stata, Matlab will be added to this example repo in the future)
 - A Latex distribution
-- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (or you can create an empty folder called ```datastore``` at the base of the repo)
+- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (You don't stritly speaking need Dropbox installed, ot access to the Dropbox for this repo. Instead, you could create an empty folder called ```datastore``` at the base of the repo)
