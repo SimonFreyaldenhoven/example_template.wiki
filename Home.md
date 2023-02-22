@@ -11,7 +11,7 @@ We use git as for version control in our projects. Depending on the nature of th
 For example,  in Windows the following commmand in ```cmd``` will create the correct junction:
 `mklink /J <location of this repo>\datastore\ <location of shared Dropbox folder>`
 
-The ```.gitignore``` file makes sure that the datastore folder and its content is not tracked in git.
+Adding the datastore folder to the ```.gitignore``` file makes sure that the datastore folder and its content is not tracked in git.
 
 
 _Some Recommended reading to learn more about Git_:
