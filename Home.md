@@ -25,7 +25,7 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * We first open an an issue for what we aim to do. This should be a well defined task than can be tackled in a timely manner. Ideally we do not have any "stale issues" that are not actively worked on.  (Instead, we keep a general To-do list in the wiki of a project). Make sure the issue has an informative and concrete title. 
 
-* We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github. Don't be afraid to commit frequently, all commits will be squashed into a single commit anyways when we merge this branch (see below)).
+* We next create a branch for this issue (this can be done directly in both Github and Gitlab once the issue is created). All work on an issue should be done on this branch. Any time you commit a change, you should include #(ISSUE NUMBER) in your commit message. That way your commit show up in the issue on Github. Commit frequently, all commits will be squashed into a single commit anyways when we merge this branch (see below)). It also avoids conflicts, as it reduces the risk of others making changes at the same time.
      * see [here](https://cbea.ms/git-commit/) for suggestions on how to write a commit message
 
 * All discussion of intermediary results or the work on his branch in general should happen in the respective issue. This keeps the discussions of different parts of the project focused and separate.
