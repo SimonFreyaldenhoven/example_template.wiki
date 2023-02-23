@@ -6,7 +6,7 @@ This is a simple repository designed to get familiar with Git and the coding pri
 
 We use git as for version control in our projects. Depending on the nature of the project we will use either Github or Gitlab to host the project. The differences between the two are minor. On either platform, we mainly use issues to manage tasks and streamline communication around our projects. Think of these as our "project management" tool.
 
-**Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox or a shared folder on the cluster for more sensitive data. To link the shared dropbox folder and make sure the relative paths are the same for everyone we use symbolic links. In particular, we create a junction at the base of the repository called ```datastore``` that links to the respective dropbox folder.
+**Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox or a shared folder on the cluster for more sensitive data. To link the the folder that contains the datasets and make sure the relative paths are the same for everyone we use symbolic links. In particular, we create a junction at the base of the repository called ```datastore``` that links to the respective dropbox folder or shared data folder on the cluster.
 
 For example,  in Windows the following commmand in ```cmd``` will create the correct junction:
 `mklink /J <location of this repo>\datastore\ <location of shared Dropbox folder>`
