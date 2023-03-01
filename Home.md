@@ -68,7 +68,7 @@ _Some useful GitHub shortcuts (press `?` on any Github page for a list)_
 You need to have the following installed on your machine to run this template:
 
 - both ```git``` and ```git lfs``` (the latter is for larger files)
-- Python, callable from the command line as ```python3```
+- Python, callable from the command line as ```python3``` (If only `python` is callable, a simple fix is to make a local copy of your `python.exe` called `python3.exe` in the same folder)
 - R, callable from the command line as ```Rscript```
 - (Stata, Matlab will be added to this example repo in the future)
 - A Latex distribution
