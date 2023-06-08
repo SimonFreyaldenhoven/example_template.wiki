@@ -70,6 +70,7 @@ You need to have the following installed on your machine to run this template:
 - both ```git``` and ```git lfs``` (the latter is for larger files)
 - Python, callable from the command line as ```python3``` (If only `python` is callable, a simple fix is to make a local copy of your `python.exe` called `python3.exe` in the same folder)
 - R, callable from the command line as ```Rscript``` (the location of your R installation needs be on your PATH on windows, also see [this link](https://helpdeskgeek.com/windows-10/add-windows-path-environment-variable/))
+- Matlab callable from the command line
 - (Stata, Matlab will be added to this example repo in the future)
 - A Latex distribution
 - A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (You don't stritly speaking need Dropbox installed, ot access to the Dropbox for this repo. Instead, you could create an empty folder called ```datastore``` at the base of the repo)
