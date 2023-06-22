@@ -73,4 +73,4 @@ You need to have the following installed on your machine to run this template:
 - Matlab callable from the command line
 - A Stata distribution. To make Stata callable, you need to add a plain text file called `path_to_stata.txt` under `analysis\source\lib`, which contains the the path to your Stata distribution. (e.g. on Windows the content of `path_to_stata.txt` may be `C:/Program Files/Stata17/StataMP-64`)
 - A Latex distribution
-- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo (You don't stritly speaking need Dropbox installed, ot access to the Dropbox for this repo. Instead, you could create an empty folder called ```datastore``` at the base of the repo)
+- A symbolic link called ```datastore``` that points to the Dropbox folder for this repo. (e.g. in Windows `mklink /J <location of this repo>\datastore\ <location of dropbox folder>\datastore`). You don't strictly speaking need access to the dropbox folder for this repo, but it illustrates how we ususally handle shared data access. To get started, you could instead create an empty folder called ```datastore``` at the base of the repo.
