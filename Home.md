@@ -4,7 +4,7 @@ This is a simple repository designed to get familiar with Git and the coding pri
 
 ## Git
 
-We use git as for version control in our projects. Depending on the nature of the project we will use either Github or Gitlab to host the project. The differences between the two are minor. On either platform, we mainly use issues to manage tasks and streamline communication around our projects. Think of these as our "project management" tool.
+We use git as for version control in our projects. We will use Github (or GitHub Enterprise) to host the project. The differences between the two are minor. On either platform, we mainly use issues to manage tasks and streamline communication around our projects. Think of these as our "project management" tool.
 
 **Make sure you never commit large files (e.g. datasets).** For any large file we use dropbox or a shared folder on the cluster for more sensitive data. To link the the folder that contains the datasets and make sure the relative paths are the same for everyone we use symbolic links. In particular, we create a junction at the base of the repository called ```datastore``` that links to the respective dropbox folder or shared data folder on the cluster.
 
@@ -38,20 +38,6 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * Delete the issue branch after it is merged and make sure the issue is closed
 
-_Some useful GitHub shortcuts (press `?` on any Github page for a list)_
-
-- press y to grab a [stable link](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
-- highlight a comment and press r to quote that comment in a new reply
-- copy the link to a comment or a commit and it will format nicely when you paste it in a new comment
-- Ctrl + k for hyperlinking
-- Ctrl + e for adding code 
-- Add collapsible sections like below for displaying long blocks of code or large figures
-<details>
-  <summary>Code</summary>
-
-`print("This is collapsed, and is helpful for not crowding the text with code and figures")`
-
-</details>
 
 ## Coding Practices
 
