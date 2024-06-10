@@ -51,7 +51,7 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 ## Prerequisities
 
-You need to have the following installed on your machine to run this template:
+You should set up the following on your machine before you run this template:
 
 - both ```git``` and ```git lfs``` (the latter is for larger files)
 - Python, callable from the command line as ```python``` (If only `python3` is callable, a simple fix is to make a local copy of your `python3.exe` called `python.exe` in the same folder)
