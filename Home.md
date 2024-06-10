@@ -34,7 +34,9 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * While working on this branch, it is good practice to frequently pull changes, especially when multiple people are working on the same issue. This helps to avoid conflicts down the line. Whenever new commits are present on the main branch (e.g. after an unrelated Merge Request is completed), it is also a good idea to pull those into the issue branch to avoid conflicts during the merge request.
 
-* When the work is completed, we start a pull request which usually involves a peer review. Only once this review is complete (and any concerns are addressed), the changes are merged back to the main branch. For this merge, we use [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) commits to keep the number of commits on the main branch to a minimum.. 
+* When the work is completed, we start a pull request which usually involves a peer review. Only once this review is complete (and any concerns are addressed), the changes are merged back to the main branch. For this merge, we use [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) commits to keep the number of commits on the main branch to a minimum.
+
+* Before we pull the trigger on the merge, we ideally "compile" the entire repo to make sure the draft is fully up-to-date with the code (meaning the log file is up-to-date and shows it successfully ran all scripts).
 
 * Delete the issue branch after it is merged and make sure the issue is closed
 
