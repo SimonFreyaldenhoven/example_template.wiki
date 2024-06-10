@@ -36,7 +36,10 @@ The general workflow we use (also see [here](https://docs.github.com/en/get-star
 
 * When the work is completed, we start a pull request which usually involves a peer review. Only once this review is complete (and any concerns are addressed), the changes are merged back to the main branch. For this merge, we use [Squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) commits to keep the number of commits on the main branch to a minimum.
 
-* Before we pull the trigger on the merge, we ideally "compile" the entire repo to make sure the draft is fully up-to-date with the code (meaning the log file is up-to-date and shows it successfully ran all scripts).
+* Before we pull the trigger on the merge:
+1) ideally "compile" the entire repo to make sure the draft is fully up-to-date with the code (meaning the log file is up-to-date and shows it successfully ran all scripts).
+2) Post a [Draftable comparison](https://www.draftable.com/compare) of the draft (or slides) that compares the version on the main branch and the branch you are trying to merge.
+
 
 * Delete the issue branch after it is merged and make sure the issue is closed
 
